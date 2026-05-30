@@ -1,0 +1,68 @@
+2026/04/01 14:31:26.959  INFO: COSMOS Version: 4.5.2
+2026/04/01 14:31:26.959  INFO: Processing CmdTlmServer configuration in file: C:/COSMOS4/projects/CHASQUI/Demo/config/tools/cmd_tlm_server/cmd_tlm_server.txt
+2026/04/01 14:31:26.961  INFO: Processing CmdTlmServer configuration in file: C:/COSMOS4/projects/CHASQUI/Demo/config/targets/INST/cmd_tlm_server.txt
+2026/04/01 14:31:26.963  INFO: Processing CmdTlmServer configuration in file: C:/COSMOS4/projects/CHASQUI/Demo/config/targets/INST/cmd_tlm_server2.txt
+2026/04/01 14:31:26.996  INFO: Marshal load success: C:/COSMOS4/projects/CHASQUI/Demo/outputs/tmp/marshal_3504ce6e29d9201886561efb21454457.bin
+2026/04/01 14:31:27.105  INFO: Creating thread for router PREIDENTIFIED_ROUTER
+2026/04/01 14:31:27.106  INFO: Creating thread for router PREIDENTIFIED_CMD_ROUTER
+2026/04/01 14:31:27.106  INFO: Creating thread for interface CHASQUI_II
+2026/04/01 14:31:27.107  INFO: Starting packet reading for PREIDENTIFIED_ROUTER
+2026/04/01 14:31:27.107  INFO: Connecting to PREIDENTIFIED_ROUTER...
+2026/04/01 14:31:27.108  INFO: PREIDENTIFIED_ROUTER Connection Success
+2026/04/01 14:31:27.108  INFO: Starting connection maintenance for PREIDENTIFIED_CMD_ROUTER
+2026/04/01 14:31:27.108  INFO: Connecting to PREIDENTIFIED_CMD_ROUTER...
+2026/04/01 14:31:27.109  INFO: PREIDENTIFIED_CMD_ROUTER Connection Success
+2026/04/01 14:31:27.109  INFO: Starting packet reading for CHASQUI_II
+2026/04/01 14:31:27.109  INFO: Connecting to CHASQUI_II...
+2026/04/01 14:31:31.203  INFO: User disconnecting interface CHASQUI_II
+2026/04/01 14:31:31.203  INFO: Killing thread for interface CHASQUI_II
+2026/04/01 14:31:32.164  INFO: Enabling Limits Group: INST2_TEMP2
+2026/04/01 14:31:32.164  INFO: Enabling Limits Group: INST2_GROUND
+2026/04/01 14:31:32.172  ERROR: CHASQUI_II Connection Failed: RuntimeError : Connect timeout
+2026/04/01 14:31:32.173  INFO: Stopped packet reading for CHASQUI_II
+2026/04/01 14:31:32.173  INFO: Disconnected from interface CHASQUI_II
+2026/04/01 14:31:33.032  INFO: User connecting interface CHASQUI_II
+2026/04/01 14:31:33.032  INFO: Creating thread for interface CHASQUI_II
+2026/04/01 14:31:33.033  INFO: Starting packet reading for CHASQUI_II
+2026/04/01 14:31:33.033  INFO: Connecting to CHASQUI_II...
+2026/04/01 14:31:38.044  ERROR: CHASQUI_II Connection Failed: RuntimeError : Connect timeout
+2026/04/01 14:31:43.055  INFO: Connecting to CHASQUI_II...
+2026/04/01 14:31:48.067  ERROR: CHASQUI_II Connection Failed: RuntimeError : Connect timeout
+2026/04/01 14:31:53.078  INFO: Connecting to CHASQUI_II...
+2026/04/01 14:31:58.090  ERROR: CHASQUI_II Connection Failed: RuntimeError : Connect timeout
+2026/04/01 14:32:03.102  INFO: Connecting to CHASQUI_II...
+2026/04/01 14:32:08.113  ERROR: CHASQUI_II Connection Failed: RuntimeError : Connect timeout
+2026/04/01 14:32:11.827  INFO: User disconnecting interface CHASQUI_II
+2026/04/01 14:32:11.828  INFO: Killing thread for interface CHASQUI_II
+2026/04/01 14:32:11.834  INFO: Stopped packet reading for CHASQUI_II
+2026/04/01 14:32:11.838  INFO: Disconnected from interface CHASQUI_II
+2026/04/01 14:32:13.458  INFO: User connecting interface CHASQUI_II
+2026/04/01 14:32:13.458  INFO: Creating thread for interface CHASQUI_II
+2026/04/01 14:32:13.458  INFO: Starting packet reading for CHASQUI_II
+2026/04/01 14:32:13.458  INFO: Connecting to CHASQUI_II...
+2026/04/01 14:32:18.469  ERROR: CHASQUI_II Connection Failed: RuntimeError : Connect timeout
+2026/04/01 14:32:23.479  INFO: Connecting to CHASQUI_II...
+2026/04/01 14:32:28.490  ERROR: CHASQUI_II Connection Failed: RuntimeError : Connect timeout
+2026/04/01 14:32:33.501  INFO: Connecting to CHASQUI_II...
+2026/04/01 14:32:38.512  ERROR: CHASQUI_II Connection Failed: RuntimeError : Connect timeout
+2026/04/01 14:32:43.523  INFO: Connecting to CHASQUI_II...
+2026/04/01 14:32:48.533  ERROR: CHASQUI_II Connection Failed: RuntimeError : Connect timeout
+2026/04/01 14:32:53.543  INFO: Connecting to CHASQUI_II...
+2026/04/01 14:32:58.555  ERROR: CHASQUI_II Connection Failed: RuntimeError : Connect timeout
+2026/04/01 14:33:03.567  INFO: Connecting to CHASQUI_II...
+2026/04/01 14:33:08.579  ERROR: CHASQUI_II Connection Failed: RuntimeError : Connect timeout
+2026/04/01 14:33:13.082  INFO: Disconnected from router INST_ROUTER
+2026/04/01 14:33:13.082  INFO: Killing thread for router PREIDENTIFIED_ROUTER
+2026/04/01 14:33:13.082  INFO: Clean disconnect from PREIDENTIFIED_ROUTER (returned nil)
+2026/04/01 14:33:13.082  INFO: Connection Lost for PREIDENTIFIED_ROUTER
+2026/04/01 14:33:13.093  INFO: Stopped packet reading for PREIDENTIFIED_ROUTER
+2026/04/01 14:33:13.093  INFO: Disconnected from router PREIDENTIFIED_ROUTER
+2026/04/01 14:33:13.093  INFO: Killing thread for router PREIDENTIFIED_CMD_ROUTER
+2026/04/01 14:33:13.099  INFO: Stopped packet reading for PREIDENTIFIED_CMD_ROUTER
+2026/04/01 14:33:13.189  INFO: Disconnected from router PREIDENTIFIED_CMD_ROUTER
+2026/04/01 14:33:13.209  INFO: Disconnected from interface INST_INT
+2026/04/01 14:33:13.209  INFO: Disconnected from interface INST2_INT
+2026/04/01 14:33:13.209  INFO: Disconnected from interface SYSTEM_INT
+2026/04/01 14:33:13.209  INFO: Killing thread for interface CHASQUI_II
+2026/04/01 14:33:13.214  INFO: Stopped packet reading for CHASQUI_II
+2026/04/01 14:33:13.219  INFO: Disconnected from interface CHASQUI_II
